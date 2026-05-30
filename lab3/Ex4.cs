@@ -14,7 +14,7 @@ namespace lab3
                 int[,] B = new int[3, 3];
                 int[,] C = new int[3, 3];
 
-                // 1. Input for Matrix A
+                // 1. Input for Matrix A 
                 Console.WriteLine("Enter elements for Matrix A (3x3):");
                 for (int i = 0; i < 3; i++)
                     for (int j = 0; j < 3; j++)
@@ -37,7 +37,7 @@ namespace lab3
                             C[i, j] += A[i, k] * B[k, j];
                         }
                     }
-                }
+                } 
 
                 // 4. Display the resulting Matrix C
                 Console.WriteLine("\nResultant Matrix C (A * B):");

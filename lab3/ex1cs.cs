@@ -32,13 +32,13 @@ namespace lab3
             }
 
             // 3. Output the result
-            Console.WriteLine("\n-------------------------------");
+            //Console.WriteLine("\n-------------------------------");
             Console.WriteLine($"The sum of odd elements is: {oddSum}");
-            Console.WriteLine("-------------------------------");
+            //Console.WriteLine("-------------------------------");
 
             // Prevent console from closing immediately
             Console.WriteLine("Press any key to exit...");
             Console.ReadKey();
         }
     }
-}
+} 

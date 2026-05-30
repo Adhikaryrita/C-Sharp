@@ -27,7 +27,7 @@ namespace lab3
                     }
                 }
 
-                // 2. Logic to sum the diagonal elements
+                // 2. Logic to sum the diag onal elements
                 // We only need one loop because diagonal elements always have i == j
                 for (int i = 0; i < 3; i++)
                 {
@@ -35,9 +35,9 @@ namespace lab3
                 }
 
                 // 3. Display the result
-                Console.WriteLine("\n-------------------------------");
+                //Console.WriteLine("\n-------------------------------");
                 Console.WriteLine($"Sum of Diagonal Elements: {sum}");
-                Console.WriteLine("-------------------------------");
+                //Console.WriteLine("-------------------------------");
 
                 Console.WriteLine("Press any key to exit...");
                 Console.ReadKey();

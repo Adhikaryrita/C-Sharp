@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>lab3.Ex4</StartupObject>
+    <StartupObject>lab3.ex10</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -46,10 +46,16 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="ex10.cs" />
     <Compile Include="ex1cs.cs" />
     <Compile Include="ex2.cs" />
     <Compile Include="ex3.cs" />
     <Compile Include="Ex4.cs" />
+    <Compile Include="Ex5.cs" />
+    <Compile Include="ex6.cs" />
+    <Compile Include="ex7.cs" />
+    <Compile Include="ex8.cs" />
+    <Compile Include="ex9.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
